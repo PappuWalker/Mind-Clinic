@@ -1,0 +1,174 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 20px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-teal: var(--teal);
+  --color-magenta: var(--magenta);
+  --color-purple: var(--purple);
+  --color-leaf: var(--leaf);
+  --color-heart: var(--heart);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-soft: 0 20px 60px -30px color-mix(in oklab, var(--ink) 30%, transparent);
+  --shadow-glow: 0 30px 80px -40px color-mix(in oklab, var(--teal) 50%, transparent);
+}
+
+:root {
+  --radius: 1rem;
+
+  --cream: oklch(0.985 0.012 85);
+  --ink: oklch(0.24 0.03 240);
+
+  --background: oklch(0.985 0.012 85);
+  --foreground: oklch(0.24 0.03 240);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.24 0.03 240);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.24 0.03 240);
+
+  --teal: oklch(0.68 0.13 195);
+  --magenta: oklch(0.62 0.22 350);
+  --purple: oklch(0.55 0.18 305);
+  --leaf: oklch(0.72 0.15 155);
+  --heart: oklch(0.68 0.2 25);
+
+  --primary: oklch(0.55 0.14 205);
+  --primary-foreground: oklch(0.985 0.012 85);
+  --secondary: oklch(0.94 0.02 90);
+  --secondary-foreground: oklch(0.24 0.03 240);
+  --muted: oklch(0.95 0.015 85);
+  --muted-foreground: oklch(0.48 0.03 240);
+  --accent: oklch(0.92 0.05 195);
+  --accent-foreground: oklch(0.24 0.03 240);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+
+  --border: oklch(0.9 0.02 90);
+  --input: oklch(0.9 0.02 90);
+  --ring: oklch(0.68 0.13 195);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@utility text-gradient-brand {
+  background: linear-gradient(120deg, var(--teal), var(--purple) 55%, var(--magenta));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility bg-grain {
+  background-image:
+    radial-gradient(
+      circle at 20% 10%,
+      color-mix(in oklab, var(--teal) 14%, transparent),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 85% 30%,
+      color-mix(in oklab, var(--magenta) 12%, transparent),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 60% 90%,
+      color-mix(in oklab, var(--leaf) 14%, transparent),
+      transparent 45%
+    );
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(2deg);
+  }
+}
+@keyframes leaf-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(6px, -10px) rotate(6deg);
+  }
+}
+@keyframes gentle-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.8;
+  }
+}
+
+@utility animate-float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+@utility animate-leaf-drift {
+  animation: leaf-drift 8s ease-in-out infinite;
+}
+@utility animate-gentle-pulse {
+  animation: gentle-pulse 4s ease-in-out infinite;
+}
