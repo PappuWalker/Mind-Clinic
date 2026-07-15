@@ -63,9 +63,7 @@ function Nav() {
             className="h-11 w-11 shrink-0"
           />
           <div className="min-w-0 leading-tight">
-            <div className="font-display text-xl font-semibold tracking-tight truncate">
-              Mind Clinic
-            </div>
+            <div className="font-display text-xl font-semibold tracking-tight">Mind Clinic</div>
             <div className="text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
               Counselling · Chennai
             </div>
@@ -373,7 +371,7 @@ function About() {
 
             <ul className="mt-8 grid sm:grid-cols-2 gap-3">
               {[
-                "Doctorate in Counselling Psychology",
+                "DOCTORATE IN (Public Admin) Labour Welfare",
                 "Trauma-informed practice",
                 "CBT, ACT & mindfulness-based",
                 "Individuals, couples & families",
