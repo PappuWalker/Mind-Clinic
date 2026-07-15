@@ -73,6 +73,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "build", content: "2026-07-15" },
       {
         title:
           "Mind Clinic — Best Counselling Psychologist in Perambur, Chennai | Dr. M. Abdul Razack",
