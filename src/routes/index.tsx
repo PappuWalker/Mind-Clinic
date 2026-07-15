@@ -25,7 +25,12 @@ export const Route = createFileRoute("/")({
 
 const PHONE = "+91 88079 14268";
 const PHONE_TEL = "+918807914268";
-const ADDRESS = "No. 43, Bunder Garden Street, Chennai, India";
+const ADDRESS =
+  "Satya Kamalam flats, 2nd floor, No. 43, Bunder Garden 1st Street, Perambur, Chennai 600011";
+const GMAPS_EMBED =
+  "https://www.google.com/maps?q=Satya+Kamalam+flats+No+43+Bunder+Garden+1st+Street+Perambur+Chennai+600011&output=embed";
+const GMAPS_DIR =
+  "https://www.google.com/maps/dir/?api=1&destination=Satya+Kamalam+flats+No+43+Bunder+Garden+1st+Street+Perambur+Chennai+600011";
 
 function Landing() {
   return (
@@ -135,9 +140,11 @@ function Hero() {
               understood, and whole.
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted-foreground leading-relaxed">
-              Compassionate, evidence-based counselling psychology in Chennai with{" "}
-              <span className="text-foreground font-medium">Dr. M. Abdul Razack, Ph.D.</span> —
-              helping you navigate anxiety, relationships, life transitions and everything in
+              Compassionate, evidence-based counselling psychology in Perambur, Chennai with{" "}
+              <span className="text-foreground font-medium">
+                Dr. M. Abdul Razack, M.Sc (Coun Psych)., M.A., M.Phil., Ph.D.
+              </span>{" "}
+              — helping you navigate stress, anger, anxiety, relationships, trauma and everything in
               between.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -161,8 +168,8 @@ function Hero() {
                 confidential
               </div>
               <div className="flex items-center gap-2">
-                <GraduationCap className="h-4 w-4" style={{ color: "var(--purple)" }} /> M.Sc · M.A
-                · M.Phil · Ph.D.
+                <GraduationCap className="h-4 w-4" style={{ color: "var(--purple)" }} /> M.Sc (Coun
+                Psych) · M.A · M.Phil · Ph.D.
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="h-4 w-4" style={{ color: "var(--magenta)" }} /> Same-week sessions
@@ -187,7 +194,7 @@ function Hero() {
             <div className="absolute -left-4 sm:-left-10 top-10 bg-card rounded-2xl shadow-soft border border-border/60 p-4 pr-5 flex items-center gap-3 animate-float-slow">
               <img src={logo} alt="" width={40} height={40} className="h-10 w-10" />
               <div className="text-sm">
-                <div className="font-semibold">15+ years</div>
+                <div className="font-semibold">8+ years</div>
                 <div className="text-muted-foreground text-xs">of clinical practice</div>
               </div>
             </div>
@@ -214,8 +221,8 @@ function Hero() {
 /* ---------------- TRUST STRIP ---------------- */
 function TrustStrip() {
   const items = [
-    { n: "2,000+", l: "Sessions delivered" },
-    { n: "15+ yrs", l: "Clinical experience" },
+    { n: "1,000+", l: "Sessions delivered" },
+    { n: "8+ yrs", l: "Clinical experience" },
     { n: "Ph.D.", l: "Counselling Psychology" },
     { n: "4.1", l: "Client-rated care" },
   ];
@@ -239,38 +246,38 @@ function Services() {
     {
       icon: Brain,
       tone: "teal",
-      title: "Anxiety & Stress",
-      body: "Reduce racing thoughts and reclaim calm through proven cognitive and mindfulness-based techniques.",
+      title: "Stress & Anxiety",
+      body: "Reduce racing thoughts and reclaim calm through proven cognitive and mindfulness-based techniques tailored to your needs.",
     },
     {
       icon: Heart,
       tone: "magenta",
-      title: "Depression & Mood",
-      body: "Move through low moods with support, structure and skills that gently rebuild energy and hope.",
+      title: "Anger Management",
+      body: "Understand your triggers and build healthier ways to express and channel anger without letting it control you.",
     },
     {
       icon: Users,
       tone: "purple",
-      title: "Relationships & Couples",
-      body: "Improve communication, resolve conflict, and build deeper trust — for couples and families.",
+      title: "Depression & Mood",
+      body: "Move through low moods with support, structure and skills that gently rebuild energy and hope.",
     },
     {
       icon: Sparkles,
       tone: "leaf",
-      title: "Personal Growth",
-      body: "Clarify values, build confidence and design a life aligned with what actually matters to you.",
+      title: "Family & Relationships",
+      body: "Improve communication, resolve conflict, and build deeper trust — for couples, families and relationships of all kinds.",
     },
     {
       icon: Sun,
       tone: "heart",
-      title: "Life Transitions",
-      body: "Career changes, grief, parenthood, relocation — thoughtful support through big moments.",
+      title: "Trauma & Recovery",
+      body: "Trauma-informed care in a safe, unhurried environment focused on your pace, your safety and your healing.",
     },
     {
       icon: ShieldCheck,
       tone: "teal",
-      title: "Trauma & Recovery",
-      body: "Trauma-informed care in a safe, unhurried environment focused on your pace and safety.",
+      title: "Personal Growth & Life Transitions",
+      body: "Clarify values, build confidence and navigate career changes, grief, parenthood or any big life moment.",
     },
   ];
   return (
@@ -349,17 +356,19 @@ function About() {
               Dr. M. Abdul Razack
             </h2>
             <div className="mt-2 text-muted-foreground">
-              M.Sc · M.A · M.Phil · Ph.D. — Counselling Psychologist
+              M.Sc (Coun Psych)., M.A., M.Phil., Ph.D. — Counselling Psychologist
             </div>
 
             <p className="mt-6 text-lg leading-relaxed text-foreground/85">
-              For over 15 years, Dr. Razack has helped individuals, couples and families across
-              Chennai find clarity, resilience and meaning. His approach blends warmth with
-              evidence-based methods drawn from CBT, humanistic and mindfulness traditions.
+              For over 8 years, Dr. Razack has helped individuals, couples and families across
+              Perambur and Chennai find clarity, resilience and meaning. His approach blends warmth
+              with evidence-based methods drawn from CBT, ACT, humanistic and mindfulness
+              traditions.
             </p>
             <p className="mt-4 text-muted-foreground leading-relaxed">
-              You'll find no judgement here — just steady, thoughtful conversation that meets you
-              exactly where you are, and helps you take one honest step forward at a time.
+              Specializing in stress, anger, depression, anxiety, trauma and family relationships —
+              you'll find no judgement here, just steady, thoughtful conversation that meets you
+              exactly where you are.
             </p>
 
             <ul className="mt-8 grid sm:grid-cols-2 gap-3">
@@ -368,6 +377,8 @@ function About() {
                 "Trauma-informed practice",
                 "CBT, ACT & mindfulness-based",
                 "Individuals, couples & families",
+                "Stress, anger & anxiety specialist",
+                "Perambur, Chennai",
               ].map((x) => (
                 <li key={x} className="flex items-start gap-2 text-sm">
                   <span
@@ -591,7 +602,17 @@ function CTA() {
 
             <div className="mt-8 grid sm:grid-cols-2 gap-4 max-w-lg">
               <ContactRow icon={MapPin} label="Visit us" value={ADDRESS} />
-              <ContactRow icon={Clock} label="Hours" value="Mon – Sat · 10am – 7pm" />
+              <ContactRow icon={Clock} label="Hours" value="Mon – Sat · 10am – 8pm" />
+            </div>
+            <div className="mt-4">
+              <a
+                href={GMAPS_DIR}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm text-foreground/70 hover:text-foreground underline underline-offset-2"
+              >
+                <MapPin className="h-3.5 w-3.5" /> Get directions on Google Maps
+              </a>
             </div>
           </div>
 
@@ -721,6 +742,25 @@ function Footer() {
         <div>
           <div className="text-xs uppercase tracking-widest text-muted-foreground mb-4">Visit</div>
           <div className="text-sm leading-relaxed">{ADDRESS}</div>
+          <a
+            href={GMAPS_DIR}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-2 inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground underline underline-offset-2"
+          >
+            <MapPin className="h-3 w-3" /> Open in Google Maps
+          </a>
+          <div className="mt-3 overflow-hidden rounded-2xl border border-border/60">
+            <iframe
+              src={GMAPS_EMBED}
+              width="100%"
+              height="160"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Mind Clinic location on Google Maps"
+            />
+          </div>
         </div>
 
         <div>

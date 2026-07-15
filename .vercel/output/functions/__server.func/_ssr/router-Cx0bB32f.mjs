@@ -1,9 +1,9 @@
 import { n as require_jsx_runtime, t as QueryClientProvider } from "../_libs/react+tanstack__react-query.mjs";
 import { c as HeadContent, d as Outlet, f as lazyRouteComponent, g as useRouter, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-YRfX6qYF.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-Cx0bB32f.js
 var import_jsx_runtime = require_jsx_runtime();
-var styles_default = "/assets/styles-DjGfK6k3.css";
+var styles_default = "/assets/styles-CHiJ-v7e.css";
 function NotFoundComponent() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 		className: "flex min-h-screen items-center justify-center bg-background px-4",
@@ -77,10 +77,10 @@ var Route$1 = createRootRouteWithContext()({
 				name: "viewport",
 				content: "width=device-width, initial-scale=1"
 			},
-			{ title: "Mind Clinic — Counselling Psychology with Dr. M. Abdul Razack, Chennai" },
+			{ title: "Mind Clinic — Best Counselling Psychologist in Perambur, Chennai | Dr. M. Abdul Razack" },
 			{
 				name: "description",
-				content: "Compassionate counselling psychology in Chennai with Dr. M. Abdul Razack, Ph.D. Confidential therapy for anxiety, depression, relationships and personal growth."
+				content: "Best counselling psychologist in Perambur, Chennai — Dr. M. Abdul Razack, M.Sc (Coun Psych)., M.A., M.Phil., Ph.D. Specializing in stress, anger, depression, anxiety, trauma & family counselling. Book your session today."
 			},
 			{
 				name: "author",
@@ -88,11 +88,11 @@ var Route$1 = createRootRouteWithContext()({
 			},
 			{
 				property: "og:title",
-				content: "Mind Clinic — Counselling Psychology, Chennai"
+				content: "Mind Clinic — Best Counselling Psychologist in Perambur, Chennai"
 			},
 			{
 				property: "og:description",
-				content: "A calm, confidential space for therapy in Chennai with Dr. M. Abdul Razack, Counselling Psychologist."
+				content: "A calm, confidential space for therapy in Perambur, Chennai with Dr. M. Abdul Razack, Counselling Psychologist. Specializing in stress, anger, depression, anxiety, trauma & relationships."
 			},
 			{
 				property: "og:type",
@@ -101,6 +101,26 @@ var Route$1 = createRootRouteWithContext()({
 			{
 				name: "twitter:card",
 				content: "summary_large_image"
+			},
+			{
+				name: "keywords",
+				content: "counselling psychologist Perambur, best psychologist Chennai, stress counselling, anger management, depression therapy, anxiety treatment, trauma counselling, family counselling, Dr. M. Abdul Razack, Mind Clinic, Perambur Chennai"
+			},
+			{
+				property: "og:locale",
+				content: "en_IN"
+			},
+			{
+				property: "og:site_name",
+				content: "Mind Clinic"
+			},
+			{
+				name: "geo.region",
+				content: "IN-TN"
+			},
+			{
+				name: "geo.placename",
+				content: "Perambur, Chennai"
 			}
 		],
 		links: [
@@ -146,7 +166,7 @@ function RootComponent() {
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Outlet, {})
 	});
 }
-var $$splitComponentImporter = () => import("./routes-BPqI9SHp.mjs");
+var $$splitComponentImporter = () => import("./routes-Bv_0eoqw.mjs");
 var rootRouteChildren = { IndexRoute: createFileRoute("/")({ component: lazyRouteComponent($$splitComponentImporter, "component") }).update({
 	id: "/",
 	path: "/",

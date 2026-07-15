@@ -1,13 +1,15 @@
 import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
 import { a as Quote, c as Leaf, d as Clock, f as Calendar, i as ShieldCheck, l as Heart, m as ArrowRight, n as Sun, o as Phone, p as Brain, r as Sparkles, s as MapPin, t as Users, u as GraduationCap } from "../_libs/lucide-react.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-BPqI9SHp.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-Bv_0eoqw.js
 var import_jsx_runtime = require_jsx_runtime();
 var mind_clinic_logo_default = "/assets/mind-clinic-logo-BDLQnEIP.jpeg";
 var hero_therapy_default = "/assets/hero-therapy-Dw71PTOK.jpeg";
 var dr_razack_default = "/assets/dr-razack-pMnAeEt_.jpeg";
 var PHONE = "+91 88079 14268";
 var PHONE_TEL = "+918807914268";
-var ADDRESS = "No. 43, Bunder Garden Street, Chennai, India";
+var ADDRESS = "Satya Kamalam flats, 2nd floor, No. 43, Bunder Garden 1st Street, Perambur, Chennai 600011";
+var GMAPS_EMBED = "https://www.google.com/maps?q=Satya+Kamalam+flats+No+43+Bunder+Garden+1st+Street+Perambur+Chennai+600011&output=embed";
+var GMAPS_DIR = "https://www.google.com/maps/dir/?api=1&destination=Satya+Kamalam+flats+No+43+Bunder+Garden+1st+Street+Perambur+Chennai+600011";
 function Landing() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: "min-h-screen bg-background text-foreground overflow-x-hidden",
@@ -148,13 +150,14 @@ function Hero() {
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 							className: "mt-6 max-w-xl text-lg text-muted-foreground leading-relaxed",
 							children: [
-								"Compassionate, evidence-based counselling psychology in Chennai with",
+								"Compassionate, evidence-based counselling psychology in Perambur, Chennai with",
 								" ",
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "text-foreground font-medium",
-									children: "Dr. M. Abdul Razack, Ph.D."
+									children: "Dr. M. Abdul Razack, M.Sc (Coun Psych)., M.A., M.Phil., Ph.D."
 								}),
-								" — helping you navigate anxiety, relationships, life transitions and everything in between."
+								" ",
+								"— helping you navigate stress, anger, anxiety, relationships, trauma and everything in between."
 							]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -192,7 +195,7 @@ function Hero() {
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(GraduationCap, {
 										className: "h-4 w-4",
 										style: { color: "var(--purple)" }
-									}), " M.Sc · M.A · M.Phil · Ph.D."]
+									}), " M.Sc (Coun Psych) · M.A · M.Phil · Ph.D."]
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 									className: "flex items-center gap-2",
@@ -228,7 +231,7 @@ function Hero() {
 									className: "text-sm",
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 										className: "font-semibold",
-										children: "15+ years"
+										children: "8+ years"
 									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 										className: "text-muted-foreground text-xs",
 										children: "of clinical practice"
@@ -263,11 +266,11 @@ function TrustStrip() {
 			className: "mx-auto max-w-7xl px-5 sm:px-8 py-8 grid grid-cols-2 md:grid-cols-4 gap-6",
 			children: [
 				{
-					n: "2,000+",
+					n: "1,000+",
 					l: "Sessions delivered"
 				},
 				{
-					n: "15+ yrs",
+					n: "8+ yrs",
 					l: "Clinical experience"
 				},
 				{
@@ -324,38 +327,38 @@ function Services() {
 				{
 					icon: Brain,
 					tone: "teal",
-					title: "Anxiety & Stress",
-					body: "Reduce racing thoughts and reclaim calm through proven cognitive and mindfulness-based techniques."
+					title: "Stress & Anxiety",
+					body: "Reduce racing thoughts and reclaim calm through proven cognitive and mindfulness-based techniques tailored to your needs."
 				},
 				{
 					icon: Heart,
 					tone: "magenta",
-					title: "Depression & Mood",
-					body: "Move through low moods with support, structure and skills that gently rebuild energy and hope."
+					title: "Anger Management",
+					body: "Understand your triggers and build healthier ways to express and channel anger without letting it control you."
 				},
 				{
 					icon: Users,
 					tone: "purple",
-					title: "Relationships & Couples",
-					body: "Improve communication, resolve conflict, and build deeper trust — for couples and families."
+					title: "Depression & Mood",
+					body: "Move through low moods with support, structure and skills that gently rebuild energy and hope."
 				},
 				{
 					icon: Sparkles,
 					tone: "leaf",
-					title: "Personal Growth",
-					body: "Clarify values, build confidence and design a life aligned with what actually matters to you."
+					title: "Family & Relationships",
+					body: "Improve communication, resolve conflict, and build deeper trust — for couples, families and relationships of all kinds."
 				},
 				{
 					icon: Sun,
 					tone: "heart",
-					title: "Life Transitions",
-					body: "Career changes, grief, parenthood, relocation — thoughtful support through big moments."
+					title: "Trauma & Recovery",
+					body: "Trauma-informed care in a safe, unhurried environment focused on your pace, your safety and your healing."
 				},
 				{
 					icon: ShieldCheck,
 					tone: "teal",
-					title: "Trauma & Recovery",
-					body: "Trauma-informed care in a safe, unhurried environment focused on your pace and safety."
+					title: "Personal Growth & Life Transitions",
+					body: "Clarify values, build confidence and navigate career changes, grief, parenthood or any big life moment."
 				}
 			].map(({ icon: Icon, tone, title, body }) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", {
 				className: "group relative rounded-3xl border border-border/70 bg-card p-7 hover:shadow-soft transition-all hover:-translate-y-1",
@@ -425,15 +428,15 @@ function About() {
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 						className: "mt-2 text-muted-foreground",
-						children: "M.Sc · M.A · M.Phil · Ph.D. — Counselling Psychologist"
+						children: "M.Sc (Coun Psych)., M.A., M.Phil., Ph.D. — Counselling Psychologist"
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-6 text-lg leading-relaxed text-foreground/85",
-						children: "For over 15 years, Dr. Razack has helped individuals, couples and families across Chennai find clarity, resilience and meaning. His approach blends warmth with evidence-based methods drawn from CBT, humanistic and mindfulness traditions."
+						children: "For over 8 years, Dr. Razack has helped individuals, couples and families across Perambur and Chennai find clarity, resilience and meaning. His approach blends warmth with evidence-based methods drawn from CBT, ACT, humanistic and mindfulness traditions."
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-4 text-muted-foreground leading-relaxed",
-						children: "You'll find no judgement here — just steady, thoughtful conversation that meets you exactly where you are, and helps you take one honest step forward at a time."
+						children: "Specializing in stress, anger, depression, anxiety, trauma and family relationships — you'll find no judgement here, just steady, thoughtful conversation that meets you exactly where you are."
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
 						className: "mt-8 grid sm:grid-cols-2 gap-3",
@@ -441,7 +444,9 @@ function About() {
 							"Doctorate in Counselling Psychology",
 							"Trauma-informed practice",
 							"CBT, ACT & mindfulness-based",
-							"Individuals, couples & families"
+							"Individuals, couples & families",
+							"Stress, anger & anxiety specialist",
+							"Perambur, Chennai"
 						].map((x) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
 							className: "flex items-start gap-2 text-sm",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
@@ -702,8 +707,18 @@ function CTA() {
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ContactRow, {
 								icon: Clock,
 								label: "Hours",
-								value: "Mon – Sat · 10am – 7pm"
+								value: "Mon – Sat · 10am – 8pm"
 							})]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+							className: "mt-4",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+								href: GMAPS_DIR,
+								target: "_blank",
+								rel: "noreferrer",
+								className: "inline-flex items-center gap-1.5 text-sm text-foreground/70 hover:text-foreground underline underline-offset-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MapPin, { className: "h-3.5 w-3.5" }), " Get directions on Google Maps"]
+							})
 						})
 					] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
 						onSubmit: (e) => {
@@ -825,13 +840,35 @@ function Footer() {
 						children: "A warm, confidential counselling practice led by Dr. M. Abdul Razack, Ph.D. — helping people across Chennai find clarity and calm."
 					})]
 				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: "text-xs uppercase tracking-widest text-muted-foreground mb-4",
-					children: "Visit"
-				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: "text-sm leading-relaxed",
-					children: ADDRESS
-				})] }),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "text-xs uppercase tracking-widest text-muted-foreground mb-4",
+						children: "Visit"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "text-sm leading-relaxed",
+						children: ADDRESS
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+						href: GMAPS_DIR,
+						target: "_blank",
+						rel: "noreferrer",
+						className: "mt-2 inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground underline underline-offset-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MapPin, { className: "h-3 w-3" }), " Open in Google Maps"]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "mt-3 overflow-hidden rounded-2xl border border-border/60",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("iframe", {
+							src: GMAPS_EMBED,
+							width: "100%",
+							height: "160",
+							style: { border: 0 },
+							loading: "lazy",
+							referrerPolicy: "no-referrer-when-downgrade",
+							title: "Mind Clinic location on Google Maps"
+						})
+					})
+				] }),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 						className: "text-xs uppercase tracking-widest text-muted-foreground mb-4",

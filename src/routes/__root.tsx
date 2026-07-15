@@ -73,21 +73,36 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Mind Clinic — Counselling Psychology with Dr. M. Abdul Razack, Chennai" },
+      {
+        title:
+          "Mind Clinic — Best Counselling Psychologist in Perambur, Chennai | Dr. M. Abdul Razack",
+      },
       {
         name: "description",
         content:
-          "Compassionate counselling psychology in Chennai with Dr. M. Abdul Razack, Ph.D. Confidential therapy for anxiety, depression, relationships and personal growth.",
+          "Best counselling psychologist in Perambur, Chennai — Dr. M. Abdul Razack, M.Sc (Coun Psych)., M.A., M.Phil., Ph.D. Specializing in stress, anger, depression, anxiety, trauma & family counselling. Book your session today.",
       },
       { name: "author", content: "Mind Clinic" },
-      { property: "og:title", content: "Mind Clinic — Counselling Psychology, Chennai" },
+      {
+        property: "og:title",
+        content: "Mind Clinic — Best Counselling Psychologist in Perambur, Chennai",
+      },
       {
         property: "og:description",
         content:
-          "A calm, confidential space for therapy in Chennai with Dr. M. Abdul Razack, Counselling Psychologist.",
+          "A calm, confidential space for therapy in Perambur, Chennai with Dr. M. Abdul Razack, Counselling Psychologist. Specializing in stress, anger, depression, anxiety, trauma & relationships.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      {
+        name: "keywords",
+        content:
+          "counselling psychologist Perambur, best psychologist Chennai, stress counselling, anger management, depression therapy, anxiety treatment, trauma counselling, family counselling, Dr. M. Abdul Razack, Mind Clinic, Perambur Chennai",
+      },
+      { property: "og:locale", content: "en_IN" },
+      { property: "og:site_name", content: "Mind Clinic" },
+      { name: "geo.region", content: "IN-TN" },
+      { name: "geo.placename", content: "Perambur, Chennai" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
