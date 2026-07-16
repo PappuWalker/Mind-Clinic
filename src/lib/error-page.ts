@@ -1,4 +1,4 @@
-export function renderErrorPage(): string {
+export function renderErrorPage(detail?: string): string {
   return `<!doctype html>
 <html lang="en">
   <head>
@@ -14,12 +14,14 @@ export function renderErrorPage(): string {
       a, button { padding: 0.5rem 1rem; border-radius: 0.375rem; font: inherit; cursor: pointer; text-decoration: none; border: 1px solid transparent; }
       .primary { background: #111; color: #fff; }
       .secondary { background: #fff; color: #111; border-color: #d1d5db; }
+      pre { background: #f5f5f5; padding: 0.75rem; border-radius: 0.375rem; font-size: 12px; text-align: left; overflow-x: auto; margin: 1rem 0; white-space: pre-wrap; word-break: break-all; }
     </style>
   </head>
   <body>
     <div class="card">
       <h1>This page didn't load</h1>
       <p>Something went wrong on our end. You can try refreshing or head back home.</p>
+      ${detail ? `<pre>${detail}</pre>` : ''}
       <div class="actions">
         <button class="primary" onclick="location.reload()">Try again</button>
         <a class="secondary" href="/">Go home</a>
