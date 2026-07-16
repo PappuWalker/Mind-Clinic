@@ -566,104 +566,51 @@ function CTA() {
           }}
         />
 
-        <div className="relative grid lg:grid-cols-[1.2fr_1fr] gap-12 items-center">
-          <div>
-            <div className="inline-flex items-center gap-2 rounded-full bg-background/60 backdrop-blur px-4 py-1.5 text-xs font-medium">
-              <Heart className="h-3.5 w-3.5" style={{ color: "var(--heart)" }} /> Reaching out is
-              the first step
-            </div>
-            <h2 className="mt-5 font-display text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight leading-[1.05]">
-              You don't have to <br />
-              carry it alone.
-            </h2>
-            <p className="mt-5 max-w-lg text-foreground/80 text-lg leading-relaxed">
-              Book a confidential session with Dr. M. Abdul Razack. We'll get back to you within one
-              business day.
-            </p>
+        <div className="relative max-w-2xl mx-auto text-center">
+          <div className="inline-flex items-center gap-2 rounded-full bg-background/60 backdrop-blur px-4 py-1.5 text-xs font-medium">
+            <Heart className="h-3.5 w-3.5" style={{ color: "var(--heart)" }} /> Reaching out is
+            the first step
+          </div>
+          <h2 className="mt-5 font-display text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight leading-[1.05]">
+            You don't have to <br />
+            carry it alone.
+          </h2>
+          <p className="mt-5 max-w-lg text-foreground/80 text-lg leading-relaxed mx-auto">
+            Book a confidential session with Dr. M. Abdul Razack. We'll get back to you within one
+            business day.
+          </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a
-                href={`tel:${PHONE_TEL}`}
-                className="inline-flex items-center gap-2 rounded-full bg-foreground text-background px-6 py-3.5 text-sm font-semibold shadow-soft hover:shadow-glow transition-all"
-              >
-                <Phone className="h-4 w-4" /> Call {PHONE}
-              </a>
-              <a
-                href={`https://wa.me/${PHONE_TEL.replace("+", "")}`}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-foreground/20 bg-background/70 backdrop-blur px-6 py-3.5 text-sm font-semibold hover:bg-background transition-colors"
-              >
-                <Calendar className="h-4 w-4" /> Message on WhatsApp
-              </a>
-            </div>
-
-            <div className="mt-8 grid sm:grid-cols-2 gap-4 max-w-lg">
-              <ContactRow icon={MapPin} label="Visit us" value={ADDRESS} />
-              <ContactRow icon={Clock} label="Hours" value="Mon – Sat · 10am – 8pm" />
-            </div>
-            <div className="mt-4">
-              <a
-                href={GMAPS_DIR}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm text-foreground/70 hover:text-foreground underline underline-offset-2"
-              >
-                <MapPin className="h-3.5 w-3.5" /> Get directions on Google Maps
-              </a>
-            </div>
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <a
+              href={`tel:${PHONE_TEL}`}
+              className="inline-flex items-center gap-2 rounded-full bg-foreground text-background px-6 py-3.5 text-sm font-semibold shadow-soft hover:shadow-glow transition-all"
+            >
+              <Phone className="h-4 w-4" /> Call {PHONE}
+            </a>
+            <a
+              href={`https://wa.me/${PHONE_TEL.replace("+", "")}`}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-foreground/20 bg-background/70 backdrop-blur px-6 py-3.5 text-sm font-semibold hover:bg-background transition-colors"
+            >
+              <Calendar className="h-4 w-4" /> Message on WhatsApp
+            </a>
           </div>
 
-          {/* Quick form */}
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              const f = e.currentTarget as HTMLFormElement;
-              const data = new FormData(f);
-              const name = data.get("name");
-              const msg = data.get("msg");
-              const body = encodeURIComponent(
-                `Hi Dr. Razack,\n\nMy name is ${name}.\n\n${msg}\n\nThank you.`,
-              );
-              window.location.href = `https://wa.me/${PHONE_TEL.replace("+", "")}?text=${body}`;
-            }}
-            className="relative rounded-3xl bg-background/85 backdrop-blur-xl border border-border/60 p-6 sm:p-8 shadow-soft"
-          >
-            <div className="font-display text-2xl font-medium">Request a callback</div>
-            <p className="text-sm text-muted-foreground mt-1">
-              Share a few details — we'll be in touch shortly.
-            </p>
-            <div className="mt-5 space-y-3">
-              <Field name="name" label="Your name" placeholder="Priya" required />
-              <Field
-                name="phone"
-                label="Phone or email"
-                placeholder="+91 · your@email.com"
-                required
-              />
-              <div>
-                <label className="text-xs font-medium text-muted-foreground">
-                  What's on your mind?
-                </label>
-                <textarea
-                  name="msg"
-                  rows={3}
-                  placeholder="A short note about what you'd like to talk about…"
-                  className="mt-1.5 w-full rounded-2xl border border-border bg-card px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-ring/60 transition"
-                  required
-                />
-              </div>
-              <button
-                type="submit"
-                className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-foreground text-background px-5 py-3.5 text-sm font-semibold hover:bg-foreground/90 transition"
-              >
-                Send request <ArrowRight className="h-4 w-4" />
-              </button>
-              <p className="text-[11px] text-muted-foreground text-center pt-1">
-                Your details stay private. We reply within one business day.
-              </p>
-            </div>
-          </form>
+          <div className="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm">
+            <ContactRow icon={MapPin} label="Visit us" value={ADDRESS} />
+            <ContactRow icon={Clock} label="Hours" value="Mon – Sat · 10am – 8pm" />
+          </div>
+          <div className="mt-3">
+            <a
+              href={GMAPS_DIR}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 text-sm text-foreground/70 hover:text-foreground underline underline-offset-2"
+            >
+              <MapPin className="h-3.5 w-3.5" /> Get directions on Google Maps
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -688,30 +635,6 @@ function ContactRow({
         <div className="text-[11px] uppercase tracking-widest text-muted-foreground">{label}</div>
         <div className="text-sm font-medium leading-snug">{value}</div>
       </div>
-    </div>
-  );
-}
-
-function Field({
-  name,
-  label,
-  placeholder,
-  required,
-}: {
-  name: string;
-  label: string;
-  placeholder?: string;
-  required?: boolean;
-}) {
-  return (
-    <div>
-      <label className="text-xs font-medium text-muted-foreground">{label}</label>
-      <input
-        name={name}
-        placeholder={placeholder}
-        required={required}
-        className="mt-1.5 w-full rounded-2xl border border-border bg-card px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-ring/60 transition"
-      />
     </div>
   );
 }
