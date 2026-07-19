@@ -221,7 +221,7 @@ function TrustStrip() {
   const items = [
     { n: "1,000+", l: "Sessions delivered" },
     { n: "8+ yrs", l: "Clinical experience" },
-    { n: "Ph.D.", l: "Counselling Psychology" },
+    { n: "Ph.D.", l: "(Public Admin) Labour Welfare" },
     { n: "4.1", l: "Client-rated care" },
   ];
   return (
